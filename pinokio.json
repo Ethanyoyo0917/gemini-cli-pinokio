@@ -1,0 +1,6 @@
+{
+  "version": "5.0",
+  "title": "Gemini CLI",
+  "description": "Google's official AI agent for your terminal. Access Gemini 2.5 Pro with 1M token context window directly from the command line.",
+  "icon": "icon.png"
+}

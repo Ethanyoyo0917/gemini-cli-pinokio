@@ -1,0 +1,20 @@
+module.exports = {
+  run: [
+    {
+      method: "shell.run",
+      params: {
+        message: [
+          "git pull"
+        ]
+      }
+    },
+    {
+      method: "shell.run",
+      params: {
+        message: [
+          "npm install -g @google/gemini-cli@latest"
+        ]
+      }
+    }
+  ]
+}
